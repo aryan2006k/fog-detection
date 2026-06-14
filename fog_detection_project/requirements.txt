@@ -1,0 +1,32 @@
+# Fog Detection and Fog Density Estimation Project
+# Python 3.10+
+
+# Core Dependencies
+torch>=2.6.0
+torchvision>=0.17.0
+numpy>=1.24.3
+opencv-python>=4.8.0
+
+# Image Processing
+Pillow>=10.0.0
+scikit-image>=0.21.0
+
+# Progress and Utilities
+tqdm>=4.66.1
+matplotlib>=3.7.2
+scipy>=1.11.2
+
+# Data Processing
+scikit-learn>=1.3.1
+pandas>=2.0.0
+
+# Optional: For better model summaries
+torchsummary>=1.5.1
+
+# Optional: For advanced image processing
+imgaug>=0.4.0
+
+# Development and Testing
+pytest>=7.4.0
+ipython>=8.14.0
+jupyter>=1.0.0
